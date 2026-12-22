@@ -12,13 +12,20 @@ class Solution(object):
         :type root: Optional[TreeNode]
         :rtype: int
         """
-        def dfs(root):
-            if root== None :
-                return 0
-            left=dfs(root.left)
-            right=dfs(root.right)
-            return 1+max(left,right)
-        return dfs(root)
+        if root is None:
+            return 0
+        queue=deque([root])
+        depth=0
+        while queue:
+            depth=depth+1
+            for _ in range(len(queue)):
+                node=queue.popleft()
+                if node.left:
+                    queue.append(node.left)
+                if node.right:
+                    queue.append(node.right)
+        return depth
+
 
     
 
