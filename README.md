@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 107
+**Problems Solved:** 108
 
-**Languages:** 🐍 Python (100) | 🔵 C (7)
+**Languages:** 🐍 Python (101) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -48,6 +48,7 @@ from LeetCode using LeetSync.
 | 80 | [Remove Duplicates From Sorted Array Ii](./80-remove-duplicates-from-sorted-array-ii) | C |
 | 81 | [Search In Rotated Sorted Array Ii](./81-search-in-rotated-sorted-array-ii) | Python |
 | 88 | [Merge Sorted Array](./88-merge-sorted-array) | C |
+| 104 | [Maximum Depth Of Binary Tree](./104-maximum-depth-of-binary-tree) | Python |
 | 118 | [Pascals Triangle](./118-pascals-triangle) | Python |
 | 120 | [Triangle](./120-triangle) | Python |
 | 121 | [Best Time To Buy And Sell Stock](./121-best-time-to-buy-and-sell-stock) | Python |
