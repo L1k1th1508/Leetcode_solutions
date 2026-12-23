@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 109
+**Problems Solved:** 110
 
-**Languages:** 🐍 Python (102) | 🔵 C (7)
+**Languages:** 🐍 Python (103) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -63,6 +63,7 @@ from LeetCode using LeetSync.
 | 169 | [Majority Element](./169-majority-element) | Python |
 | 189 | [Rotate Array](./189-rotate-array) | Python |
 | 198 | [House Robber](./198-house-robber) | Python |
+| 199 | [Binary Tree Right Side View](./199-binary-tree-right-side-view) | Python |
 | 204 | [Count Primes](./204-count-primes) | Python |
 | 209 | [Minimum Size Subarray Sum](./209-minimum-size-subarray-sum) | Python |
 | 219 | [Contains Duplicate Ii](./219-contains-duplicate-ii) | Python |
