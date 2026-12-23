@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 112
+**Problems Solved:** 113
 
-**Languages:** 🐍 Python (105) | 🔵 C (7)
+**Languages:** 🐍 Python (106) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -49,6 +49,7 @@ from LeetCode using LeetSync.
 | 81 | [Search In Rotated Sorted Array Ii](./81-search-in-rotated-sorted-array-ii) | Python |
 | 88 | [Merge Sorted Array](./88-merge-sorted-array) | C |
 | 102 | [Binary Tree Level Order Traversal](./102-binary-tree-level-order-traversal) | Python |
+| 103 | [Binary Tree Zigzag Level Order Traversal](./103-binary-tree-zigzag-level-order-traversal) | Python |
 | 104 | [Maximum Depth Of Binary Tree](./104-maximum-depth-of-binary-tree) | Python |
 | 118 | [Pascals Triangle](./118-pascals-triangle) | Python |
 | 120 | [Triangle](./120-triangle) | Python |
