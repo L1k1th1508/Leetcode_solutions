@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 110
+**Problems Solved:** 111
 
-**Languages:** 🐍 Python (103) | 🔵 C (7)
+**Languages:** 🐍 Python (104) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -75,6 +75,7 @@ from LeetCode using LeetSync.
 | 410 | [Split Array Largest Sum](./410-split-array-largest-sum) | Python |
 | 485 | [Max Consecutive Ones](./485-max-consecutive-ones) | Python |
 | 486 | [Predict The Winner](./486-predict-the-winner) | Python |
+| 515 | [Find Largest Value In Each Tree Row](./515-find-largest-value-in-each-tree-row) | Python |
 | 540 | [Single Element In A Sorted Array](./540-single-element-in-a-sorted-array) | Python |
 | 560 | [Subarray Sum Equals K](./560-subarray-sum-equals-k) | Python |
 | 628 | [Maximum Product Of Three Numbers](./628-maximum-product-of-three-numbers) | Python |
