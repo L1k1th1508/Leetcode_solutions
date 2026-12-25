@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 113
+**Problems Solved:** 114
 
-**Languages:** 🐍 Python (106) | 🔵 C (7)
+**Languages:** 🐍 Python (107) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -22,6 +22,7 @@ from LeetCode using LeetSync.
 | 1 | [Two Sum](./1-two-sum) | Python |
 | 3 | [Longest Substring Without Repeating Characters](./3-longest-substring-without-repeating-characters) | Python |
 | 4 | [Median Of Two Sorted Arrays](./4-median-of-two-sorted-arrays) | Python |
+| 9 | [Palindrome Number](./9-palindrome-number) | Python |
 | 11 | [Container With Most Water](./11-container-with-most-water) | Python |
 | 13 | [Roman To Integer](./13-roman-to-integer) | Python |
 | 15 | [3Sum](./15-3sum) | Python |
