@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 115
+**Problems Solved:** 116
 
-**Languages:** 🐍 Python (108) | 🔵 C (7)
+**Languages:** 🐍 Python (109) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -58,6 +58,7 @@ from LeetCode using LeetSync.
 | 121 | [Best Time To Buy And Sell Stock](./121-best-time-to-buy-and-sell-stock) | Python |
 | 123 | [Best Time To Buy And Sell Stock Iii](./123-best-time-to-buy-and-sell-stock-iii) | Python |
 | 136 | [Single Number](./136-single-number) | Python |
+| 144 | [Binary Tree Preorder Traversal](./144-binary-tree-preorder-traversal) | Python |
 | 151 | [Reverse Words In A String](./151-reverse-words-in-a-string) | Python |
 | 153 | [Find Minimum In Rotated Sorted Array](./153-find-minimum-in-rotated-sorted-array) | Python |
 | 154 | [Find Minimum In Rotated Sorted Array Ii](./154-find-minimum-in-rotated-sorted-array-ii) | Python |
