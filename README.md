@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 117
+**Problems Solved:** 118
 
-**Languages:** 🐍 Python (110) | 🔵 C (7)
+**Languages:** 🐍 Python (111) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -135,6 +135,7 @@ from LeetCode using LeetSync.
 | 4074 | [Count Subarrays With Majority Element I](./4074-count-subarrays-with-majority-element-i) | Python |
 | 4107 | [Find Missing Elements](./4107-find-missing-elements) | Python |
 | 4135 | [Concatenate Non Zero Digits And Multiply By Sum I](./4135-concatenate-non-zero-digits-and-multiply-by-sum-i) | Python |
+| 4212 | [Toggle Light Bulbs](./4212-toggle-light-bulbs) | Python |
 | 4242 | [Sum Of Gcd Of Formed Pairs](./4242-sum-of-gcd-of-formed-pairs) | Python |
 
 <!-- PROBLEMS_END -->
