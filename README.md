@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 118
+**Problems Solved:** 119
 
-**Languages:** 🐍 Python (111) | 🔵 C (7)
+**Languages:** 🐍 Python (112) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -137,6 +137,7 @@ from LeetCode using LeetSync.
 | 4135 | [Concatenate Non Zero Digits And Multiply By Sum I](./4135-concatenate-non-zero-digits-and-multiply-by-sum-i) | Python |
 | 4212 | [Toggle Light Bulbs](./4212-toggle-light-bulbs) | Python |
 | 4242 | [Sum Of Gcd Of Formed Pairs](./4242-sum-of-gcd-of-formed-pairs) | Python |
+| 4275 | [Traffic Signal Color](./4275-traffic-signal-color) | Python |
 
 <!-- PROBLEMS_END -->
 
