@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 119
+**Problems Solved:** 120
 
-**Languages:** 🐍 Python (112) | 🔵 C (7)
+**Languages:** 🐍 Python (113) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -51,6 +51,7 @@ from LeetCode using LeetSync.
 | 88 | [Merge Sorted Array](./88-merge-sorted-array) | C |
 | 94 | [Binary Tree Inorder Traversal](./94-binary-tree-inorder-traversal) | Python |
 | 100 | [Same Tree](./100-same-tree) | Python |
+| 101 | [Symmetric Tree](./101-symmetric-tree) | Python |
 | 102 | [Binary Tree Level Order Traversal](./102-binary-tree-level-order-traversal) | Python |
 | 103 | [Binary Tree Zigzag Level Order Traversal](./103-binary-tree-zigzag-level-order-traversal) | Python |
 | 104 | [Maximum Depth Of Binary Tree](./104-maximum-depth-of-binary-tree) | Python |
