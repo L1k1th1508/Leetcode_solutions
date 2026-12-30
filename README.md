@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 120
+**Problems Solved:** 121
 
-**Languages:** 🐍 Python (113) | 🔵 C (7)
+**Languages:** 🐍 Python (114) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -112,6 +112,7 @@ from LeetCode using LeetSync.
 | 1961 | [Maximum Ice Cream Bars](./1961-maximum-ice-cream-bars) | Python |
 | 1970 | [Sorting The Sentence](./1970-sorting-the-sentence) | Python |
 | 2106 | [Find Greatest Common Divisor Of Array](./2106-find-greatest-common-divisor-of-array) | Python |
+| 2163 | [Kth Distinct String In An Array](./2163-kth-distinct-string-in-an-array) | Python |
 | 2190 | [Count Common Words With One Occurrence](./2190-count-common-words-with-one-occurrence) | Python |
 | 2210 | [Find Target Indices After Sorting Array](./2210-find-target-indices-after-sorting-array) | C |
 | 2265 | [Partition Array According To Given Pivot](./2265-partition-array-according-to-given-pivot) | Python |
