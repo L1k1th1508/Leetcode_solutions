@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 122
+**Problems Solved:** 123
 
-**Languages:** 🐍 Python (115) | 🔵 C (7)
+**Languages:** 🐍 Python (116) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -103,6 +103,7 @@ from LeetCode using LeetSync.
 | 1519 | [Minimum Subsequence In Non Increasing Order](./1519-minimum-subsequence-in-non-increasing-order) | Python |
 | 1538 | [Maximum Points You Can Obtain From Cards](./1538-maximum-points-you-can-obtain-from-cards) | Python |
 | 1574 | [Maximum Product Of Two Elements In An Array](./1574-maximum-product-of-two-elements-in-an-array) | Python |
+| 1586 | [Longest Subarray Of 1S After Deleting One Element](./1586-longest-subarray-of-1s-after-deleting-one-element) | Python |
 | 1605 | [Minimum Number Of Days To Make M Bouquets](./1605-minimum-number-of-days-to-make-m-bouquets) | Python |
 | 1616 | [Minimum Difference Between Largest And Smallest Value In Three Moves](./1616-minimum-difference-between-largest-and-smallest-value-in-three-moves) | Python |
 | 1646 | [Kth Missing Positive Number](./1646-kth-missing-positive-number) | Python |
