@@ -8,9 +8,9 @@ from LeetCode using LeetSync.
 ## 📊 Progress
 
 <!-- STATS_START -->
-**Problems Solved:** 124
+**Problems Solved:** 125
 
-**Languages:** 🐍 Python (117) | 🔵 C (7)
+**Languages:** 🐍 Python (118) | 🔵 C (7)
 <!-- STATS_END -->
 
 ## 📝 Solved Problems
@@ -30,6 +30,7 @@ from LeetCode using LeetSync.
 | 17 | [Letter Combinations Of A Phone Number](./17-letter-combinations-of-a-phone-number) | Python |
 | 18 | [4Sum](./18-4sum) | Python |
 | 20 | [Valid Parentheses](./20-valid-parentheses) | Python |
+| 22 | [Generate Parentheses](./22-generate-parentheses) | Python |
 | 26 | [Remove Duplicates From Sorted Array](./26-remove-duplicates-from-sorted-array) | Python |
 | 27 | [Remove Element](./27-remove-element) | C |
 | 31 | [Next Permutation](./31-next-permutation) | Python |
